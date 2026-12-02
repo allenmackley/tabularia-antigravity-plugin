@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tabularia",
+  "displayName": "Tabularia",
+  "version": "1.0.0",
+  "description": "Read and revise your book, article, or screenplay in Tabularia, the writing studio, with changes in drafts you review and merge when you choose.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What manuscripts do I have in Tabularia?",
+    "Does the middle of my novel drag?",
+    "Make character sheets from my manuscript."
+  ],
+  "author": {
+    "name": "Mackley Studios",
+    "url": "https://tabularia.app"
+  },
+  "homepage": "https://tabularia.app",
+  "license": "LicenseRef-Tabularia",
+  "keywords": ["writing", "editing", "novel", "manuscript", "screenplay", "nonfiction", "fiction"]
+}
